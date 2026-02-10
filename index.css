@@ -315,6 +315,47 @@ footer {
     font-size: 0.85rem;
 }
 
+/* Security Notice */
+.security-notice {
+    margin-top: 4rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    position: relative;
+    z-index: 10;
+}
+
+.security-notice h4 {
+    color: #ffbd2e;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.security-notice p {
+    font-size: 0.95rem;
+    color: var(--text-white);
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+.security-notice .steps {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
 @media (max-width: 1024px) {
 
     .asset-left,
